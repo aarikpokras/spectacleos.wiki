@@ -6,9 +6,11 @@ spectacleOS is a shell-based, non-bootable operating system made with basic Pyth
 ## Quick Start
 To start spectacleOS, `cd` into your spectacleOS directory.
 
-Run `./specs start`.
+Run `./first-time`.
 
 Follow the directions.
+
+Run `./specs start` and follow the directions.
 
 ## See also
 [Executables and Syntax: Important](https://github.com/aarikpokras/spectacleos/wiki/Executables-and-Syntax#important)

@@ -25,5 +25,5 @@ Requires no syntax, just directly run
          [ -updates ]   Check for updates
          [ -tutorial ]  Tutorial (Requires compilation)
 
-### See also:
+### See also
 [Running and Compilation](https://github.com/aarikpokras/spectacleos/wiki/Running-and-Compilation#compiling-certain-spectacleos-programs)

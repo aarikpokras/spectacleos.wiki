@@ -12,3 +12,4 @@ Follow the directions.
 
 ## See also
 [Executables and Syntax: Important](https://github.com/aarikpokras/spectacleos/wiki/Executables-and-Syntax#important)
+[Important Information](https://github.com/aarikpokras/spectacleos/wiki/Important-Information)

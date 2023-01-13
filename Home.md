@@ -9,3 +9,6 @@ To start spectacleOS, `cd` into your spectacleOS directory.
 Run `./specs start`.
 
 Follow the directions.
+
+## See also
+[Executables and Syntax: Important](https://github.com/aarikpokras/spectacleos/wiki/Executables-and-Syntax#important)

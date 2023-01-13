@@ -2,7 +2,9 @@
 ### The key icon
 When you sign in as a spectacleOS user, it may ask for your password with the little key icon. <img src="https://i.ibb.co/GdJtLvv/image.png" width="9"> This is *not* your spectacleOS password. It is the password you log in to your computer with.
 
-### Maskpass
+### pip packages
+Certain pip packages, like `maskpass` download when you run `./specs start`. Read below. 
+#### Maskpass
 You may notice (if you're observant and have quick eyes) that the word "maskpass" appears on your screen repeatedly when you run spectacleOS. This is ***not*** to steal your *real* password, but to mask your spectacleOS password (with a "*") when you type it in.
 
 ### Summary

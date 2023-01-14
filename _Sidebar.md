@@ -1,1 +1,1 @@
-specs
+## Welcome to the spectacleOS wiki!

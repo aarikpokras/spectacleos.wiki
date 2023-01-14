@@ -22,7 +22,7 @@ Requires no syntax, just directly run
 
          [ -h ]         help
          [ start ]      starts spectacleOS
-         [ -sboot ]     Opens directory checker
+         [ -sboot ]     Opens directory checker (Deprecated)
          [ -updates ]   Check for updates
          [ -tutorial ]  Tutorial (Requires compilation)
 

@@ -5,8 +5,6 @@
 ++++
 
 
-This text is centered.
-
 == Welcome to the spectacleOS wiki!
 Some useful pages for quick reference:
 

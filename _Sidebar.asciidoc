@@ -9,7 +9,7 @@ Some useful pages for quick reference:
 
 * https://github.com/aarikpokras/spectacleos/wiki#quick-start[Quick Start]
 
-* https://github.com/aarikpokras/spectacleos/wiki/Commands-Inside-spectacleOS[spectacleOS Commands]
+* https://github.com/aarikpokras/spectacleos/wiki/Commands-in-spectacleOS[spectacleOS Commands]
 
 * https://github.com/aarikpokras/spectacleos/wiki/Important-Information[Important Info]
 

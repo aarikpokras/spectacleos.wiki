@@ -8,6 +8,7 @@ when you are outside of the spectacleOS directory.
 Intended to be directly used:
 * `specs`
 * `migrator`
+
 Intended to be indirectly used:
 * `cmdhelpS0`
 * `cmdhelp`

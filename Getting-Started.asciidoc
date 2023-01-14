@@ -1,0 +1,24 @@
+== Downloading
+Run
+[,bash]
+----
+git clone git@github.com:aarikpokras/spectacleos.git
+----
+
+== Once you've downloaded it
+
+Don't enter the directory yet.
+
+Run `chmod -R 755 spectacleos spectacleos/bin`
+
+`cd spectacleos`
+
+Run `./first-time` and follow the instructions.
+
+=== Running it
+
+Run `./specs start`
+
+=== Checking for updates
+
+`./specs -updates`

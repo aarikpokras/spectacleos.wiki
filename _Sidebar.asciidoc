@@ -4,14 +4,13 @@
 </p>
 ++++
 
-
 == Welcome to the spectacleOS wiki!
 Some useful pages for quick reference:
 
-* [Quick Start](https://github.com/aarikpokras/spectacleos/wiki#quick-start)
+* https://github.com/aarikpokras/spectacleos/wiki#quick-start[Quick Start]
 
-* [spectacleOS Commands](https://github.com/aarikpokras/spectacleos/wiki/Commands-Inside-spectacleOS)
+* https://github.com/aarikpokras/spectacleos/wiki/Commands-Inside-spectacleOS[spectacleOS Commands]
 
-* [Important Info](https://github.com/aarikpokras/spectacleos/wiki/Important-Information)
+* https://github.com/aarikpokras/spectacleos/wiki/Important-Information[Important Info]
 
 Or, if you want, you can click the "pages" tab above!

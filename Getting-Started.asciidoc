@@ -17,6 +17,11 @@ Run `./first-time` and follow the instructions.
 
 === Running it
 
+==== Optional
+Run `./specs` and `./specs -h` to make sure the executable isn't corrupt.
+++++
+<hr />
+++++
 Run `./specs start`
 
 === Checking for updates

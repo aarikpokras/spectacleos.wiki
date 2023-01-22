@@ -1,7 +1,7 @@
 == List
 
 ----
-spectacleOS Help
+All commands
 fuzzver			Returns the version of the OS. (No longer maintained)
 dirn			Returns the name of the current working directory.
 dir			Returns files and directories in the current working directory.

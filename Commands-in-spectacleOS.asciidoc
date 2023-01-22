@@ -1,5 +1,5 @@
 == List
-[,plaintext]
+
 ----
 spectacleOS Help
 fuzzver			Returns the version of the OS. (No longer maintained)

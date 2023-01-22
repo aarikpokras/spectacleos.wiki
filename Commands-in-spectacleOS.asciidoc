@@ -16,6 +16,20 @@ echo			Opens a dialog to make the shell return inputted text.
 makef			Opens a dialog to make a folder
 math			Simple calculator. Type 'eva' to evaluate a raw expression.
 	Operations: *, /, +, -
+cls			Clear.
 open			Opens a file or application of your choice.
 	--args	Passes arguments to the app's main() function.
+webcon			Uses curl to get contents of a webpage.
+headsortails		Flip a coin!
+magic8ball		A magic 8 ball. Make sure to ask your question **before** you run it.
+custcol			Customize the colors.
+	default
+	black
+	red
+	green
+	yellow
+	blue
+	purple
+	cyan
+	white
 ----
